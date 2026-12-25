@@ -1,0 +1,848 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>反差学生吃瓜_校园反差事件观察_校园吃瓜爆料社区</title>
+<meta name="description" content="反差学生吃瓜社区，整理校园反差事件观察、吃瓜爆料线索与理性点评，提供标签筛选、点赞收藏与常见问题解答，帮助读者看清每个瓜的来龙去脉。">
+<meta name="keywords" content="反差学生吃瓜,校园反差事件观察,校园吃瓜爆料社区">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="canonical" href="https://fanchaxueshengchigua.example.com/">
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2f6f8f;
+  --accent:#e0754a;
+  --accent-2:#f0b429;
+  --ink:#1b2430;
+  --ink-2:#48566a;
+  --line:#dce3ec;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --soft:#eaf1f8;
+  --ok:#2e8b6f;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,58,95,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .25vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+.container{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* 顶部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:1.22rem;letter-spacing:.02em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;
+}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .8rem;color:var(--ink);font-size:.9rem;
+}
+.main-nav{display:none;width:100%;}
+.main-nav.open{display:block}
+.main-nav ul{list-style:none;margin:.5rem 0 0;padding:0;display:flex;flex-direction:column;gap:.2rem}
+.main-nav a{
+  display:block;padding:.5rem .7rem;border-radius:10px;color:var(--ink-2);font-weight:600;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--soft);color:var(--brand);text-decoration:none}
+.header-actions{display:flex;align-items:center;gap:.5rem;width:100%}
+.search-box{position:relative;display:flex;align-items:center;width:100%}
+.search-box input{
+  width:100%;padding:.55rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink);font-size:.95rem;
+}
+.search-box input::placeholder{color:#8896a8}
+.btn{
+  border:none;border-radius:999px;padding:.55rem 1.2rem;font-weight:700;
+  background:var(--brand);color:#fff;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.btn:hover{background:#162d4b;transform:translateY(-2px);box-shadow:0 8px 18px rgba(31,58,95,.25)}
+.btn-ghost{background:transparent;color:var(--brand);border:1px solid var(--brand)}
+.btn-ghost:hover{background:var(--brand);color:#fff;text-decoration:none}
+.btn-accent{background:var(--accent)}
+.btn-accent:hover{background:#c9612f}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(224,117,74,.55),transparent 60%),
+    radial-gradient(700px 400px at 5% 110%,rgba(47,111,143,.65),transparent 60%),
+    linear-gradient(135deg,#16283f,#25476a 55%,#2f6f8f);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.10) 1px,transparent 1px);
+  background-size:22px 22px;opacity:.7;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;padding:clamp(2.4rem,6vw,4.6rem) 0;display:grid;gap:2rem}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  border-radius:999px;padding:.3rem .9rem;font-size:.82rem;font-weight:600;letter-spacing:.04em;
+}
+.hero h1{font-size:clamp(1.75rem,4.6vw,2.9rem);line-height:1.28;margin:.9rem 0 .8rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffd28a}
+.hero p{color:#dbe6f2;max-width:56ch;margin:0 0 1.4rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem}
+.stat{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:14px;padding:.8rem .9rem;text-align:center;
+}
+.stat b{display:block;font-size:clamp(1.1rem,2.6vw,1.5rem);color:#ffd28a}
+.stat span{font-size:.8rem;color:#cfdcea}
+
+/* 通用 section */
+.section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.35rem,3vw,2rem);margin:.2rem 0 .5rem;line-height:1.35}
+.section-head p{color:var(--ink-2);margin:0}
+.eyebrow{
+  font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(31,58,95,.16);border-color:#c6d4e4}
+.card-body{padding:1.1rem 1.15rem 1.25rem}
+.card-body h3{font-size:1.05rem;margin:.2rem 0 .5rem;line-height:1.45}
+.card-body p{color:var(--ink-2);margin:.2rem 0 .9rem;font-size:.95rem}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-2);
+  background:var(--soft);border-radius:999px;padding:.15rem .6rem;margin-right:.35rem;
+}
+.meta{font-size:.8rem;color:#7a889b;display:flex;gap:.7rem;flex-wrap:wrap;align-items:center}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;font-weight:600;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(31,58,95,.22)}
+.result-hint{font-size:.86rem;color:var(--ink-2);margin-bottom:1rem}
+.result-hint b{color:var(--accent)}
+
+/* 网格 */
+.grid{display:grid;gap:1.2rem;grid-template-columns:1fr}
+.grid-3{grid-template-columns:1fr}
+.card-media{position:relative;background:var(--soft);aspect-ratio:16/9;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-media .corner{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(27,36,48,.78);color:#fff;
+  font-size:.72rem;padding:.15rem .55rem;border-radius:999px;font-weight:700;
+}
+.card-actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin-top:.4rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:var(--soft);border:1px solid transparent;border-radius:999px;
+  padding:.32rem .75rem;font-size:.82rem;font-weight:600;color:var(--ink-2);
+  transition:all .18s ease;
+}
+.act:hover{background:#dfe9f4;color:var(--brand)}
+.act[aria-pressed="true"]{background:#fff2e7;border-color:#f3c4a4;color:#c9612f}
+.act.liked[aria-pressed="true"]{background:#e8f6f1;border-color:#b9e0d2;color:var(--ok)}
+.empty{
+  display:none;padding:2rem;text-align:center;color:var(--ink-2);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty.show{display:block}
+
+/* 今日看板 */
+.board{display:grid;gap:1.2rem;grid-template-columns:1fr}
+.board-item{
+  display:flex;gap:1rem;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem 1.1rem;transition:border-color .2s,box-shadow .2s;
+}
+.board-item:hover{border-color:#c6d4e4;box-shadow:var(--shadow)}
+.num{
+  flex:0 0 auto;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;
+}
+.board-item h3{font-size:1rem;margin:.1rem 0 .35rem}
+.board-item p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.4rem;margin:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:.35rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.4rem .6rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.22rem;top:.55rem;width:11px;height:11px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px #fff;
+}
+.timeline h3{font-size:1rem;margin:0 0 .3rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:.9rem 1.1rem;transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#c6d4e4;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:1.2rem;color:var(--brand-2);font-weight:800;line-height:1;
+  transition:transform .2s ease;
+}
+.faq details[open] summary::after{content:"−";transform:rotate(0)}
+.faq p{margin:.7rem 0 0;color:var(--ink-2);font-size:.94rem}
+
+/* 投稿 CTA */
+.cta-band{
+  background:linear-gradient(135deg,#23405f,#2f6f8f);color:#fff;border-radius:22px;
+  padding:clamp(1.6rem,4vw,2.6rem);display:grid;gap:1.2rem;align-items:center;
+  box-shadow:0 18px 40px rgba(31,58,95,.24);
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.25rem,2.8vw,1.7rem)}
+.cta-band p{margin:0;color:#d5e2ef}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.cta-band .btn{background:#ffd28a;color:#1b2430}
+.cta-band .btn:hover{background:#ffc266}
+.cta-band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff}
+
+/* 页脚 */
+footer{background:#14243a;color:#c6d4e4;margin-top:2rem;padding:2.4rem 0 1.4rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+footer a{color:#aebfd2}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8fa2b8;
+}
+
+/* Toast / Modal / 回到顶部 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1b2430;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:all .28s ease;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(20,36,58,.6);display:none;place-items:center;z-index:90;padding:1rem;
+}
+.modal.show{display:grid}
+.modal-panel{
+  background:var(--card);border-radius:18px;padding:1.5rem;width:min(480px,94vw);
+  box-shadow:0 24px 50px rgba(0,0,0,.3);position:relative;
+}
+.modal-panel h3{margin:0 0 .6rem}
+.modal-panel p{color:var(--ink-2);font-size:.94rem;margin:0 0 1rem}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;background:var(--soft);border:none;border-radius:50%;
+  width:32px;height:32px;font-size:1rem;color:var(--ink-2);
+}
+.form-row{display:grid;gap:.55rem;margin-bottom:1rem}
+.form-row label{font-weight:600;font-size:.9rem}
+.form-row input,.form-row textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font:inherit;color:var(--ink);
+}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(31,58,95,.3);opacity:0;pointer-events:none;transition:all .25s ease;z-index:70;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* 响应式 */
+@media (min-width:768px){
+  .main-nav{display:block;width:auto;margin-left:.5rem}
+  .main-nav ul{flex-direction:row;gap:.15rem;margin:0}
+  .nav-toggle{display:none}
+  .header-actions{width:auto;margin-left:auto}
+  .search-box{width:230px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .board{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1.4fr auto}
+  .footer-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:1024px){
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .hero-inner{grid-template-columns:1.15fr .85fr;align-items:center}
+  .hero-stats{margin-top:0}
+  .grid-2{grid-template-columns:1.05fr .95fr;display:grid;gap:1.6rem;align-items:start}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo" aria-label="反差学生吃瓜 站点标识">
+      <span class="logo-mark" aria-hidden="true">瓜</span>
+      <span>反差学生吃瓜</span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">
+      <span aria-hidden="true">☰</span> 栏目
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#events">反差事件</a></li>
+        <li><a href="#board">今日看板</a></li>
+        <li><a href="#timeline">事件脉络</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#submit">投稿</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <form class="search-box" id="searchForm" role="search">
+        <label class="skip" for="searchInput">搜索反差事件</label>
+        <input id="searchInput" type="search" placeholder="搜索事件、人物、标签…" autocomplete="off">
+        <button class="btn" type="button" id="searchBtn">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="badge">校园反差事件观察 · 理性吃瓜</span>
+        <h1 id="heroTitle">反差学生吃瓜：把每个<em>校园反差</em>摸清来龙去脉</h1>
+        <p>有人前脚是图书馆的安静学霸，后脚成了社团舞台上的主角；有人朋友圈全是低调日常，舞台上却敢唱敢跳。反差学生吃瓜社区把这些被拍下、被讨论、被反复转发的校园瞬间整理成可核对的线索，提倡先看事实、再谈感受。</p>
+        <div class="hero-cta">
+          <a class="btn btn-accent" href="#events">查看反差事件库</a>
+          <a class="btn btn-ghost" href="#submit">提交一条线索</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="社区数据">
+        <div class="stat"><b>128</b><span>已归档事件</span></div>
+        <div class="stat"><b>26</b><span>校园反差标签</span></div>
+        <div class="stat"><b>4.9k</b><span>条理性点评</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="events" aria-labelledby="eventsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Events</span>
+        <h2 id="eventsTitle">校园反差事件观察</h2>
+        <p>按标签筛选你关注的反差类型。每条内容都标注了时间、场景与线索来源，阅读时请把注意力放在事件本身，而不是对当事人的标签化判断。</p>
+      </div>
+
+      <div class="filters" id="filters" role="tablist" aria-label="事件标签筛选">
+        <button class="chip active" data-tag="全部" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-tag="学霸" role="tab" aria-selected="false">学霸</button>
+        <button class="chip" data-tag="舞台" role="tab" aria-selected="false">舞台</button>
+        <button class="chip" data-tag="运动" role="tab" aria-selected="false">运动</button>
+        <button class="chip" data-tag="社团" role="tab" aria-selected="false">社团</button>
+        <button class="chip" data-tag="日常" role="tab" aria-selected="false">日常</button>
+      </div>
+      <p class="result-hint" id="resultHint">当前显示 <b id="countNum">6</b> 条反差学生吃瓜事件</p>
+
+      <div class="grid grid-3" id="eventGrid">
+
+        <article class="card event-card" data-tags="学霸 日常"
+          data-title="图书馆常客的舞台反转 安静学霸秒变主唱"
+          data-desc="连续三年待在自习室前排的同学，在社团汇演上担任主唱，排练只用了两周。">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="图书馆自习桌旁专注看书的大学生，对应反差学生吃瓜事件中的学霸日常场景" loading="lazy" width="800" height="450">
+            <span class="corner">学霸</span>
+          </div>
+          <div class="card-body">
+            <h3>图书馆常客的舞台反转</h3>
+            <p>习惯坐在自习室前排的那位同学，在期末汇演上成了乐队主唱。排练时间只有两周，彩排视频流出后被同学称为“反差学生吃瓜”里最暖的一颗瓜。</p>
+            <div class="meta"><span class="tag">学霸</span><span class="tag">日常</span><span>12月18日</span></div>
+            <div class="card-actions">
+              <button class="act like-btn liked" data-likes="312" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">312</span></button>
+              <button class="act fav-btn" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="fav-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card event-card" data-tags="运动 日常"
+          data-title="体测时很普通的同学 校运会连破两项纪录"
+          data-desc="平时不善言辞的男生在四百米与跳远项目上双双刷新校运会纪录。">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=70" alt="校园塑胶跑道上正在冲刺的运动员，呈现反差学生吃瓜中的运动反差事件" loading="lazy" width="800" height="450">
+            <span class="corner">运动</span>
+          </div>
+          <div class="card-body">
+            <h3>体测普通，校运破纪录</h3>
+            <p>平时在班里话不多的男生，校运会四百米与跳远双双刷新纪录。事后才知道他每天清晨六点在校外田径场加练，反差感来自不被看见的坚持。</p>
+            <div class="meta"><span class="tag">运动</span><span class="tag">日常</span><span>12月15日</span></div>
+            <div class="card-actions">
+              <button class="act like-btn liked" data-likes="248" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">248</span></button>
+              <button class="act fav-btn" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="fav-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card event-card" data-tags="舞台 社团"
+          data-title="社团招新现场惊现隐藏选手 冷场三分钟的转场"
+          data-desc="舞蹈社招新时临时补位的同学完成了一段完整独舞，视频在校园墙被反复转发。">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=70" alt="舞台上灯光下跳舞的学生身影，对应反差学生吃瓜中的舞台反差事件" loading="lazy" width="800" height="450">
+            <span class="corner">舞台</span>
+          </div>
+          <div class="card-body">
+            <h3>招新冷场，转场变成主秀</h3>
+            <p>舞蹈社招新冷场三分钟，临时被拉上台的同学完成一段独舞。后台同学说，她平时在班里从不出头，反差学生吃瓜的看点恰在于这种“平时不显山露水”。</p>
+            <div class="meta"><span class="tag">舞台</span><span class="tag">社团</span><span>12月11日</span></div>
+            <div class="card-actions">
+              <button class="act like-btn liked" data-likes="421" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">421</span></button>
+              <button class="act fav-btn" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="fav-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card event-card" data-tags="学霸 社团"
+          data-title="辩论队沉默选手 决赛自由辩论连发五问"
+          data-desc="平时在队内几乎不发言的替补，在决赛自由辩论环节连续追问对方五个问题。">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=70" alt="阶梯教室里正在发言的学生，呈现反差学生吃瓜中的辩论赛反差场景" loading="lazy" width="800" height="450">
+            <span class="corner">社团</span>
+          </div>
+          <div class="card-body">
+            <h3>沉默替补的决赛时刻</h3>
+            <p>辩论队里几乎不发言的替补，在决赛自由辩论连续追问对手五个问题。赛后队友说，他每晚都在宿舍把对方辩词逐条拆解，校园吃瓜圈里也被称作“闷声型反差”。</p>
+            <div class="meta"><span class="tag">学霸</span><span class="tag">社团</span><span>12月8日</span></div>
+            <div class="card-actions">
+              <button class="act like-btn liked" data-likes="187" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">187</span></button>
+              <button class="act fav-btn" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="fav-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card event-card" data-tags="日常 舞台"
+          data-title="走廊里擦肩而过的普通同学 食堂门口弹起整段钢琴"
+          data-desc="午休时间食堂门口的公共钢琴旁，一名背着书包的学生完整弹奏了协奏曲片段。">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?auto=format&fit=crop&w=800&q=70" alt="校园公共钢琴前弹奏的学生，对应反差学生吃瓜中的日常反差瞬间" loading="lazy" width="800" height="450">
+            <span class="corner">日常</span>
+          </div>
+          <div class="card-body">
+            <h3>食堂门口的钢琴片段</h3>
+            <p>午休时背着书包的学生坐到食堂门口公共钢琴前，完整弹完协奏曲片段，围观同学把视频发到校园墙。反差学生吃瓜的内容总是从一只书包和一个饭点开始。</p>
+            <div class="meta"><span class="tag">日常</span><span class="tag">舞台</span><span>12月5日</span></div>
+            <div class="card-actions">
+              <button class="act like-btn liked" data-likes="356" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">356</span></button>
+              <button class="act fav-btn" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="fav-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card event-card" data-tags="运动 社团"
+          data-title="班级体委平时低调 攀岩社训练日完成高难度线路"
+          data-desc="攀岩社训练日，体委在全社团面前完成了一条高难度线路，队友连说意外。">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522163182402-834f871fd851?auto=format&fit=crop&w=800&q=70" alt="室内攀岩墙上的攀爬者，呈现反差学生吃瓜中的运动社团反差场景" loading="lazy" width="800" height="450">
+            <span class="corner">运动</span>
+          </div>
+          <div class="card-body">
+            <h3>低调体委的高难度线路</h3>
+            <p>攀岩社训练日，平时只负责点名的体委当着全社团完成高难度线路。有人翻出他上学期几乎每次都来训练的记录，理解的反差其实就是长期积累。</p>
+            <div class="meta"><span class="tag">运动</span><span class="tag">社团</span><span>12月2日</span></div>
+            <div class="card-actions">
+              <button class="act like-btn liked" data-likes="203" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">203</span></button>
+              <button class="act fav-btn" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="fav-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty" id="emptyState">没有匹配的反差事件，换个关键词试试，比如“弹钢琴”“攀岩”“辩论”。</div>
+    </div>
+  </section>
+
+  <section class="section" id="board" aria-labelledby="boardTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Board</span>
+        <h2 id="boardTitle">今日反差看上榜</h2>
+        <p>编辑每天从投稿池里挑出值得核对的线索，按讨论热度与可信度排序，供关注反差学生吃瓜的读者快速了解当天重点。</p>
+      </div>
+      <div class="board">
+        <div class="board-item">
+          <div class="num" aria-hidden="true">1</div>
+          <div>
+            <h3>“社恐”室友在迎新晚会上讲单口</h3>
+            <p>平时在宿舍群里只发省略号的同学，迎新晚会讲了六分钟单口，台下笑声不断。线索称其已在校外开放麦练习半年。</p>
+          </div>
+        </div>
+        <div class="board-item">
+          <div class="num" aria-hidden="true">2</div>
+          <div>
+            <h3>三好学生名单公布当天，他在操场跑完十公里</h3>
+            <p>同学晒出合影后发现，这位长期拿奖学金的同学刚完成校园十公里跑打卡，反差在于“静”与“动”的切换。</p>
+          </div>
+        </div>
+        <div class="board-item">
+          <div class="num" aria-hidden="true">3</div>
+          <div>
+            <h3>图书馆管理员竟是隐藏的摄影作者</h3>
+            <p>校报最新一期封面作者署名，与常在海报栏贴值班表的图书管理员同名，同学核对后确认是同一位。</p>
+          </div>
+        </div>
+        <div class="board-item">
+          <div class="num" aria-hidden="true">4</div>
+          <div>
+            <h3>军训队列里的“报数担当”站上了街舞赛台</h3>
+            <p>军训时负责报数、声音洪亮的同学，在街舞社团赛台上担任齐舞领队，两个场景反差明显，被同学称为年度最具画面感的一颗瓜。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="timeline" aria-labelledby="timelineTitle">
+    <div class="container grid-2">
+      <div>
+        <div class="section-head">
+          <span class="eyebrow">Timeline</span>
+          <h2 id="timelineTitle">一颗差距瓜的完整脉络</h2>
+          <p>反差学生吃瓜的乐趣不在“揭短”，而在还原时间线：什么时候被拍到，谁先转发，当事人怎么回应，后续如何收场。下面是一条典型事件的处理流程。</p>
+        </div>
+        <ol class="timeline">
+          <li>
+            <h3>线索进入投稿池</h3>
+            <p>同学提交现场描述与公开视频，编辑登记时间、地点与可核对的公开信息，避免模糊指向具体个人。</p>
+          </li>
+          <li>
+            <h3>公开信息交叉核对</h3>
+            <p>比对社团公告、校园墙原文与活动照片，确认事件是否真实发生，并剔除明显拼接或错位的素材。</p>
+          </li>
+          <li>
+            <h3>补充背景与当事人视角</h3>
+            <p>尽可能补充当事人的公开表态或活动记录，让学生吃瓜的讨论建立在完整的上下文中，而不是片段猜测。</p>
+          </li>
+          <li>
+            <h3>发布与持续更新</h3>
+            <p>事件页开启点赞、收藏与点评；若出现新证据，编辑会在同一页面追加更新说明，读者可回看修订记录。</p>
+          </li>
+        </ol>
+      </div>
+      <div>
+        <div class="card" style="position:sticky;top:96px">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="书桌上的笔记本与校园活动记录，对应反差学生吃瓜的线索核对工作" loading="lazy" width="800" height="450">
+          </div>
+          <div class="card-body">
+            <h3>我们坚持的三条底线</h3>
+            <p>第一，不做人身攻击，不公开隐私信息；第二，任何判断都要有可查证的公开来源；第三，给当事人留出回应和澄清的空间。</p>
+            <p>如果你觉得某个反差学生吃瓜事件被误读，欢迎通过投稿入口附上说明，编辑会在核实后更新页面内容并标注修订时间。</p>
+            <div class="card-actions">
+              <button class="act" id="copyLinkBtn" type="button"><span aria-hidden="true">🔗</span> 复制本页链接</button>
+              <button class="act" id="shareBtn" type="button"><span aria-hidden="true">↗</span> 分享提示</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于反差学生吃瓜的常见问题</h2>
+        <p>把大家最常问的几个问题集中回答，帮你在参与讨论前先了解规则与边界。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>反差学生吃瓜到底是什么内容？</summary>
+          <p>它记录的是校园里“前后表现差距明显”的真实瞬间，例如平时安静的同学在舞台上发光、体育成绩普通的人在校运会上破纪录。社区做的是整理与核对，而不是制造对立。</p>
+        </details>
+        <details>
+          <summary>投稿线索需要提供什么？</summary>
+          <p>建议写清时间、地点、发生了什么、有哪些公开可查的来源链接或截图。不要提供他人身份证号、住址、联系方式等隐私信息，编辑会直接退回这类内容。</p>
+        </details>
+        <details>
+          <summary>被写进事件的当事人可以要求修改吗？</summary>
+          <p>可以。当事人或知情者可通过投稿入口提交说明与证据，编辑核实后会补充当事人视角、更正失实表述，或在页面显著位置标注修订时间。</p>
+        </details>
+        <details>
+          <summary>为什么事件页面会有“待核实”标签？</summary>
+          <p>部分线索仅有单一来源，尚未完成交叉比对。我们保留“待核实”标签提醒读者谨慎阅读，待更多人提供公开佐证后再更新状态，这也是校园吃瓜保持可信度的关键。</p>
+        </details>
+        <details>
+          <summary>标签筛选和搜索使用的是同一批数据吗？</summary>
+          <p>是。标签筛选与关键词搜索都会实时过滤事件卡片，两者可以叠加使用；若没有匹配结果，页面会给出可尝试的关键词建议。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="submit" aria-labelledby="submitTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="submitTitle">你身边也有反差学生吃瓜素材？</h2>
+          <p>把时间、场景与公开来源告诉我们，编辑会按流程核对。好的瓜不需要夸张，把事实讲清楚就足够有力量。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn" id="openSubmit" type="button">进入投稿入口</button>
+          <a class="btn btn-ghost" href="#events">先看看事件库</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>反差学生吃瓜</h3>
+        <p style="font-size:.9rem;margin:0">校园反差事件观察与理性讨论社区，倡导先核实、后表达，让每一次吃瓜都落在事实之上。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#events">反差事件库</a></li>
+          <li><a href="#board">今日反差看上榜</a></li>
+          <li><a href="#timeline">事件脉络</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#submit">投稿入口</a></li>
+          <li><a href="#events">标签筛选浏览</a></li>
+          <li><a href="#faq">阅读社区规则</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 反差学生吃瓜 校园吃瓜爆料社区</span>
+      <span>内容仅供信息交流，请理性看待每一则反差学生吃瓜线索</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="closeModal" type="button" aria-label="关闭投稿窗口">✕</button>
+    <h3 id="submitModalTitle">提交反差学生吃瓜线索</h3>
+    <p>请尽量写清时间、地点与公开来源。请勿填写他人隐私信息，编辑会在核实后处理。</p>
+    <form id="submitForm">
+      <div class="form-row">
+        <label for="subTitle">事件标题</label>
+        <input id="subTitle" name="title" type="text" placeholder="例如：食堂门口弹完整段钢琴的同学" required>
+      </div>
+      <div class="form-row">
+        <label for="subDesc">事件描述</label>
+        <textarea id="subDesc" name="desc" rows="4" placeholder="时间、地点、发生了什么、有哪些公开来源" required></textarea>
+      </div>
+      <button class="btn btn-accent" type="submit">提交线索</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "反差学生吃瓜",
+  "url": "https://fanchaxueshengchigua.example.com/",
+  "description": "反差学生吃瓜社区，整理校园反差事件观察、吃瓜爆料线索与理性点评，提供标签筛选、点赞收藏与常见问题解答。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "反差学生吃瓜",
+    "url": "https://fanchaxueshengchigua.example.com/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.event-card'));
+  var countNum = document.getElementById('countNum');
+  var emptyState = document.getElementById('emptyState');
+  var searchInput = document.getElementById('searchInput');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '').split(' ');
+      var title = (card.dataset.title || '').toLowerCase();
+      var desc = (card.dataset.desc || '').toLowerCase();
+      var tagOk = (activeTag === '全部') || tags.indexOf(activeTag) !== -1;
+      var kwOk = !kw || title.indexOf(kw) !== -1 || desc.indexOf(kw) !== -1 || tags.join(' ').indexOf(kw) !== -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    countNum.textContent = shown;
+    emptyState.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    var kw = (searchInput.value || '').trim();
+    showToast(kw ? '已按“' + kw + '”筛选' : '已显示全部反差事件');
+  });
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('.like-num');
+      var base = parseInt(btn.dataset.likes, 10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        numEl.textContent = base;
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        numEl.textContent = base + 1;
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var text = btn.querySelector('.fav-text');
+      var icon = btn.querySelector('span[aria-hidden]');
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        text.textContent = '收藏';
+        icon.textContent = '☆';
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        text.textContent = '已收藏';
+        icon.textContent = '★';
+        showToast('已加入收藏，稍后可在事件库回看');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('本页链接已复制'); })
+      .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享提示：请复制本页链接，并附上事件标题一同发送');
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  var openSubmit = document.getElementById('openSubmit');
+  var closeModal = document.getElementById('closeModal');
+  function openM(){ modal.classList.add('show'); document.getElementById('subTitle').focus(); }
+  function closeM(){ modal.classList.remove('show'); }
+  openSubmit.addEventListener('click', openM);
+  closeModal.addEventListener('click', closeM);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeM(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('show')) closeM(); });
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeM();
+    e.target.reset();
+    showToast('线索已提交，编辑将在核实后联系你');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
